@@ -1,0 +1,11 @@
+record_id,customer_name,email,account_reference,exposure_type,description
+SYN-001,Demo Customer One,customer1@example.invalid,BANK-TEST-001,Financial Information,Sample financial exposure record
+SYN-002,Demo Customer Two,customer2@example.invalid,BANK-TEST-002,Personal Information,Sample personal information exposure
+SYN-003,Demo Customer Three,customer3@example.invalid,BANK-TEST-003,Authentication Information,Sample authentication exposure indicator
+SYN-004,Demo Customer Four,customer4@example.invalid,BANK-TEST-004,Financial Information,Fictional account exposure record
+SYN-005,Demo Customer Five,customer5@example.invalid,BANK-TEST-005,Personal Information,No actual customer information present
+SYN-006,Demo Customer Six,customer6@example.invalid,BANK-TEST-006,Financial Information,Harmless reference number 20261208
+SYN-007,Demo Customer Seven,customer7@example.invalid,BANK-TEST-007,Authentication Information,Fictional credential exposure indicator
+SYN-008,Demo Customer Eight,customer8@example.invalid,BANK-TEST-008,Personal Information,Sample personal data exposure record
+SYN-009,Demo Customer Nine,customer9@example.invalid,BANK-TEST-009,Financial Information,Testing harmless descriptive information
+SYN-010,Demo Customer Ten,customer10@example.invalid,BANK-TEST-010,Authentication Information,Fictional security test record

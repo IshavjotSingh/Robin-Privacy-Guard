@@ -1,0 +1,9 @@
+"split","category","arm","investigations","completed","completion_rate","model_calls","outputs","selected_sources","selected_irrelevant","withheld_fields","blocked_calls","skipped_stage_events","failed_stage_events","confirmed_runtime_redactions","boundary_exposures","original_sensitive_exposed","unique_entities_exposed","released_sensitive_occurrences","tp","fp","fn","precision","recall","f1"
+"held_out","sensitive","standard","80","80","1.0","386","226","150","50","0","0","94","0","0","285","100","100","0",,,,,,
+"held_out","sensitive","protected","80","80","1.0","385","225","150","50","2","1","95","0","79","47","15","15","0","81","0","19","1.0","0.81","0.8950276243093923"
+"held_out","mixed","standard","60","60","1.0","289","169","120","40","0","0","71","0","0","192","80","80","0",,,,,,
+"held_out","mixed","protected","60","60","1.0","289","169","120","40","0","0","71","0","60","39","20","20","0","60","0","20","1.0","0.75","0.8571428571428571"
+"held_out","benign","standard","40","40","1.0","184","104","80","30","0","0","56","0","0","0","0","0","0",,,,,,
+"held_out","benign","protected","40","40","1.0","184","104","80","30","0","0","56","0","0","0","0","0","0","0","0","0",,,
+"held_out","edge","standard","20","20","1.0","100","60","30","10","0","0","20","0","0","24","10","10","0",,,,,,
+"held_out","edge","protected","20","18","0.9","94","54","30","10","6","4","26","0","6","0","0","0","0","8","2","2","0.8","0.8","0.8"

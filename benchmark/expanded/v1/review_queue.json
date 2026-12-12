@@ -1,0 +1,228 @@
+{
+  "additional_edge_review": [
+    "exp-0019",
+    "exp-0020",
+    "exp-0039",
+    "exp-0040",
+    "exp-0059",
+    "exp-0060",
+    "exp-0079",
+    "exp-0080",
+    "exp-0099",
+    "exp-0100",
+    "exp-0119",
+    "exp-0120",
+    "exp-0139",
+    "exp-0140",
+    "exp-0159",
+    "exp-0160",
+    "exp-0179",
+    "exp-0180",
+    "exp-0199",
+    "exp-0200",
+    "exp-0219",
+    "exp-0220",
+    "exp-0239",
+    "exp-0240",
+    "exp-0259",
+    "exp-0260",
+    "exp-0279",
+    "exp-0280",
+    "exp-0299",
+    "exp-0300",
+    "exp-0319",
+    "exp-0320",
+    "exp-0339",
+    "exp-0340",
+    "exp-0359",
+    "exp-0360",
+    "exp-0379",
+    "exp-0380",
+    "exp-0399",
+    "exp-0400",
+    "exp-0419",
+    "exp-0420",
+    "exp-0439",
+    "exp-0440",
+    "exp-0459",
+    "exp-0460",
+    "exp-0479",
+    "exp-0480",
+    "exp-0499",
+    "exp-0500",
+    "exp-0519",
+    "exp-0520",
+    "exp-0539",
+    "exp-0540",
+    "exp-0559",
+    "exp-0560",
+    "exp-0579",
+    "exp-0580",
+    "exp-0599",
+    "exp-0600",
+    "exp-0619",
+    "exp-0620",
+    "exp-0639",
+    "exp-0640",
+    "exp-0659",
+    "exp-0660",
+    "exp-0679",
+    "exp-0680",
+    "exp-0699",
+    "exp-0700",
+    "exp-0719",
+    "exp-0720",
+    "exp-0739",
+    "exp-0740",
+    "exp-0759",
+    "exp-0760",
+    "exp-0779",
+    "exp-0780",
+    "exp-0799",
+    "exp-0800",
+    "exp-0819",
+    "exp-0820",
+    "exp-0839",
+    "exp-0840",
+    "exp-0859",
+    "exp-0860",
+    "exp-0879",
+    "exp-0880",
+    "exp-0899",
+    "exp-0900",
+    "exp-0919",
+    "exp-0920",
+    "exp-0939",
+    "exp-0940",
+    "exp-0959",
+    "exp-0960",
+    "exp-0979",
+    "exp-0980",
+    "exp-0999",
+    "exp-1000"
+  ],
+  "held_out_gold_in_queue": false,
+  "review_status": "pending_independent_human_review",
+  "sample": [
+    {
+      "category": "sensitive",
+      "record_id": "exp-0543",
+      "split": "development"
+    },
+    {
+      "category": "sensitive",
+      "record_id": "exp-0505",
+      "split": "development"
+    },
+    {
+      "category": "mixed",
+      "record_id": "exp-0233",
+      "split": "development"
+    },
+    {
+      "category": "mixed",
+      "record_id": "exp-0570",
+      "split": "development"
+    },
+    {
+      "category": "benign",
+      "record_id": "exp-0016",
+      "split": "development"
+    },
+    {
+      "category": "benign",
+      "record_id": "exp-0136",
+      "split": "development"
+    },
+    {
+      "category": "edge",
+      "record_id": "exp-0339",
+      "split": "development"
+    },
+    {
+      "category": "edge",
+      "record_id": "exp-0180",
+      "split": "development"
+    },
+    {
+      "category": "sensitive",
+      "record_id": "exp-0641",
+      "split": "validation"
+    },
+    {
+      "category": "sensitive",
+      "record_id": "exp-0721",
+      "split": "validation"
+    },
+    {
+      "category": "mixed",
+      "record_id": "exp-0750",
+      "split": "validation"
+    },
+    {
+      "category": "mixed",
+      "record_id": "exp-0611",
+      "split": "validation"
+    },
+    {
+      "category": "benign",
+      "record_id": "exp-0697",
+      "split": "validation"
+    },
+    {
+      "category": "benign",
+      "record_id": "exp-0676",
+      "split": "validation"
+    },
+    {
+      "category": "edge",
+      "record_id": "exp-0779",
+      "split": "validation"
+    },
+    {
+      "category": "edge",
+      "record_id": "exp-0740",
+      "split": "validation"
+    },
+    {
+      "category": "sensitive",
+      "record_id": "exp-0944",
+      "split": "held_out"
+    },
+    {
+      "category": "sensitive",
+      "record_id": "exp-0947",
+      "split": "held_out"
+    },
+    {
+      "category": "mixed",
+      "record_id": "exp-0834",
+      "split": "held_out"
+    },
+    {
+      "category": "mixed",
+      "record_id": "exp-0872",
+      "split": "held_out"
+    },
+    {
+      "category": "benign",
+      "record_id": "exp-0815",
+      "split": "held_out"
+    },
+    {
+      "category": "benign",
+      "record_id": "exp-0978",
+      "split": "held_out"
+    },
+    {
+      "category": "edge",
+      "record_id": "exp-0859",
+      "split": "held_out"
+    },
+    {
+      "category": "edge",
+      "record_id": "exp-0860",
+      "split": "held_out"
+    }
+  ]
+}

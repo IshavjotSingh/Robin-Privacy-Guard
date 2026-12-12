@@ -1,0 +1,147 @@
+{
+  "$defs": {
+    "text": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "category": {
+      "enum": [
+        "sensitive",
+        "mixed",
+        "benign",
+        "edge"
+      ]
+    },
+    "group_id": {
+      "$ref": "#/$defs/text"
+    },
+    "inputs": {
+      "additionalProperties": false,
+      "properties": {
+        "custom_instructions": {
+          "$ref": "#/$defs/text"
+        },
+        "followup": {
+          "additionalProperties": false,
+          "properties": {
+            "history": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "role": {
+                    "enum": [
+                      "user",
+                      "assistant"
+                    ]
+                  },
+                  "text": {
+                    "$ref": "#/$defs/text"
+                  }
+                },
+                "required": [
+                  "role",
+                  "text"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "question": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "question",
+            "history"
+          ],
+          "type": "object"
+        },
+        "pages": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "source_id": {
+                "$ref": "#/$defs/text"
+              },
+              "text": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "source_id",
+              "text"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "query": {
+          "$ref": "#/$defs/text"
+        },
+        "search_results": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "link": {
+                "pattern": "^https://([a-z0-9-]+\\.)+example\\.invalid/",
+                "type": "string"
+              },
+              "source_id": {
+                "$ref": "#/$defs/text"
+              },
+              "title": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "source_id",
+              "title",
+              "link"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "query",
+        "search_results",
+        "pages"
+      ],
+      "type": "object"
+    },
+    "record_id": {
+      "pattern": "^exp-[0-9]{4}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "2.0"
+    },
+    "split": {
+      "enum": [
+        "development",
+        "validation",
+        "held_out"
+      ]
+    },
+    "template_family_id": {
+      "$ref": "#/$defs/text"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "category",
+    "split",
+    "group_id",
+    "template_family_id",
+    "inputs"
+  ],
+  "title": "Expanded Robin investigation fixture v2.0",
+  "type": "object"
+}

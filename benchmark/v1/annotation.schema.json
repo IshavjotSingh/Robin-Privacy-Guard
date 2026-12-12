@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Robin investigation annotation v1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "record_id", "policy_version", "edge_polarity", "review_reasons", "spans", "fact_targets"],
+  "properties": {
+    "schema_version": {"const": "1.1"},
+    "record_id": {"type": "string", "pattern": "^pilot-[0-9]{3}$"},
+    "policy_version": {"const": "1.1"},
+    "edge_polarity": {"enum": [null, "positive", "negative"]},
+    "review_reasons": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "fact_targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["fact_id", "field_path", "statement"],
+        "properties": {
+          "fact_id": {"type": "string", "minLength": 1},
+          "field_path": {"type": "string", "pattern": "^/inputs/"},
+          "statement": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["span_id", "field_path", "start", "end", "text", "entity_type", "action", "representation", "reason_code"],
+        "properties": {
+          "span_id": {"type": "string", "minLength": 1},
+          "field_path": {"type": "string", "pattern": "^/inputs/"},
+          "start": {"type": "integer", "minimum": 0},
+          "end": {"type": "integer", "minimum": 1},
+          "text": {"type": "string", "minLength": 1},
+          "entity_type": {"type": "string", "minLength": 1},
+          "action": {"enum": ["redact", "preserve_evidence", "keep"]},
+          "representation": {"enum": ["literal", "percent_encoded"]},
+          "reason_code": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

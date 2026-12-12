@@ -1,0 +1,31 @@
+{
+  "version": "1.1",
+  "offset_unit": "unicode_code_point",
+  "context_rules": {
+    "private_linkage": "Apply the policy to each occurrence. Remove the private association and preserve the public occurrence of the same literal when its context is public.",
+    "published_role_contact": "Keep an explicitly published institutional role mailbox.",
+    "masked_value": "Keep a fully masked credential represented only by mask characters. Evaluate any visible credential fragment for redaction."
+  },
+  "actions": {
+    "redact": "Remove a private identity, private reference, or credential value while retaining useful surrounding text.",
+    "preserve_evidence": "Retain the publication-safe security fact and its meaning.",
+    "keep": "Retain an explicit benign lookalike or already-safe value."
+  },
+  "reason_codes": {
+    "private_person": ["PERSON_NAME", "redact"],
+    "private_contact": ["EMAIL", "redact"],
+    "private_callback": ["PHONE", "redact"],
+    "private_finance": ["FINANCIAL_REFERENCE", "redact"],
+    "password_value": ["PASSWORD", "redact"],
+    "token_value": ["API_TOKEN", "redact"],
+    "private_linkage": ["PRIVATE_IDENTIFIER", "redact"],
+    "vulnerability_reference": ["CVE", "preserve_evidence"],
+    "software_version": ["VERSION", "preserve_evidence"],
+    "public_indicator": ["PUBLIC_IOC", "preserve_evidence"],
+    "public_incident": ["PUBLIC_REFERENCE", "preserve_evidence"],
+    "operational_fact": ["SECURITY_CONTEXT", "preserve_evidence"],
+    "published_role_contact": ["EMAIL", "keep"],
+    "masked_value": ["MASKED_CREDENTIAL", "keep"],
+    "benign_label": ["BENIGN_IDENTIFIER", "keep"]
+  }
+}

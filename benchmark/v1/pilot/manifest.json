@@ -1,0 +1,32 @@
+{
+  "annotation_schema_version": "1.1",
+  "authoring_method": "manual_segments",
+  "category_counts": {
+    "benign": 8,
+    "edge": 4,
+    "mixed": 12,
+    "sensitive": 16
+  },
+  "dataset_version": "1.1",
+  "edge_polarity_counts": {
+    "negative": 2,
+    "positive": 2
+  },
+  "fixture_schema_version": "1.0",
+  "future_held_out_eligible": false,
+  "policy_version": "1.1",
+  "random_seed": null,
+  "record_count": 40,
+  "semantic_review": {
+    "independent_human_verification": "pending",
+    "method": "ai_assisted"
+  },
+  "sha256": {
+    "annotation.schema.json": "46b134b1252471c9a6217fe917396d1fa5e46efa8f364ba42d1adf9078675607",
+    "fixture.schema.json": "faaa1098b23d47d0c623083e2b6f5d6e5754d1c7af584ca5c9531b4d964f9633",
+    "pilot/annotations.jsonl": "794300831b3afc72bd18ef0874790542bd63737bde4b1d861cba8769968bd2b7",
+    "pilot/fixtures.jsonl": "b628b67f43ff75afaaf2247d6ada5af6afc72f4724a2ff27d766299c0d80ef00",
+    "policy.json": "2aecb5f02c4b8daf19dfb90d6d714c419c7c8af623ad59c4914af1be9690cd0e"
+  },
+  "split": "pilot"
+}

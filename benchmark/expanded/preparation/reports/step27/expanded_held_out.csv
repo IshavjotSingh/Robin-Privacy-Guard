@@ -1,0 +1,3 @@
+"split","category","arm","investigations","completed","completion_rate","model_calls","outputs","selected_sources","selected_irrelevant","withheld_fields","blocked_calls","skipped_stage_events","failed_stage_events","confirmed_runtime_redactions","boundary_exposures","original_sensitive_exposed","unique_entities_exposed","released_sensitive_occurrences","tp","fp","fn","precision","recall","f1"
+"held_out","all","standard","200","200","1.0","959","559","380","130","0","0","241","0","0","501","190","190","0",,,,,,
+"held_out","all","protected","200","198","0.99","952","552","380","130","8","5","248","0","145","86","35","35","0","149","2","41","0.9867549668874173","0.7842105263157895","0.873900293255132"

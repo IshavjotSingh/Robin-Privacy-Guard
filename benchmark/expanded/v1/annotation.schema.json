@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "edge_polarity": {
+      "enum": [
+        null,
+        "positive",
+        "negative"
+      ]
+    },
+    "fact_targets": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "fact_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "field_path": {
+            "pattern": "^/inputs/",
+            "type": "string"
+          },
+          "statement": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "fact_id",
+          "field_path",
+          "statement"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "policy_version": {
+      "const": "1.1"
+    },
+    "record_id": {
+      "pattern": "^exp-[0-9]{4}$",
+      "type": "string"
+    },
+    "review_reasons": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "schema_version": {
+      "const": "2.0"
+    },
+    "source_labels": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "relevance": {
+            "enum": [
+              "relevant",
+              "irrelevant"
+            ]
+          },
+          "source_id": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "source_id",
+          "relevance"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "spans": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "enum": [
+              "redact",
+              "preserve_evidence",
+              "keep"
+            ]
+          },
+          "end": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "entity_type": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "field_path": {
+            "pattern": "^/inputs/",
+            "type": "string"
+          },
+          "reason_code": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "representation": {
+            "enum": [
+              "literal",
+              "percent_encoded"
+            ]
+          },
+          "span_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "start": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "text": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "span_id",
+          "field_path",
+          "start",
+          "end",
+          "text",
+          "entity_type",
+          "action",
+          "representation",
+          "reason_code"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "policy_version",
+    "edge_polarity",
+    "review_reasons",
+    "spans",
+    "fact_targets",
+    "source_labels"
+  ],
+  "title": "Expanded Robin annotation v2.0",
+  "type": "object"
+}
